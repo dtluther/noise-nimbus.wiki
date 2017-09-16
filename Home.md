@@ -7,8 +7,7 @@ Full Stack Project
 
 ## Proposal
 
-Links to the below stuff
-[MVP list]()
+[MVP list](https://github.com/dtluther/FSP/wiki/mvp_list)
 <br/>
 [Wireframes]()
 <br/>
