@@ -7,15 +7,16 @@ Full Stack Project
 
 ## Proposal
 
-[MVP list](https://github.com/dtluther/FSP/wiki/MVP-list)
+[MVP list](https://github.com/dtluther/FSP/wiki/MVP-List)
 <br/>
-[Wireframes]()
+[Wireframes](https://github.com/dtluther/FSP/wiki/Wireframes)
 <br/>
-[Component Hierarchy]()
+[Component Hierarchy](https://github.com/dtluther/FSP/wiki/Component-Hierarchy)
 <br/>
-[Sample State]()
+[Sample State](https://github.com/dtluther/FSP/wiki/Sample-State)
 <br/>
-[Routes]()
+[Routes](https://github.com/dtluther/FSP/wiki/Routes)
 <br/>
-[Schema]()
+[Schema](https://github.com/dtluther/FSP/wiki/Schema)
+
 
