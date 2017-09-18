@@ -8,8 +8,6 @@
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
 | first_name | string | |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
 
 `tracks`
 --------
@@ -19,7 +17,9 @@
 | title | string | not null, indexed |
 | genre | string | not null |
 | user_id | integer | not null, indexed |
-| id | integer | not null, primary key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 * `user_id` references `users`
 
 `comments`
@@ -30,6 +30,8 @@
 | body | text | not null |
 | author_id | integer | not null, indexed |
 | track_id | integer | not null, indexed |
-| id | integer | not null, primary key |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |
+
 * `author_id` references `users`
 * `track_id` references `tracks`
