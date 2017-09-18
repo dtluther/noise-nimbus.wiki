@@ -11,7 +11,7 @@ Full Stack Project
 <br/>
 [Wireframes](https://github.com/dtluther/FSP/wiki/Wireframes)
 <br/>
-[Component Hierarchy](https://github.com/dtluther/FSP/wiki/Component-Hierarchy)
+[Component Hierarchy](https://github.com/dtluther/FSP/wiki/React-Component-Hierarchy)
 <br/>
 [Sample State](https://github.com/dtluther/FSP/wiki/Sample-State)
 <br/>
