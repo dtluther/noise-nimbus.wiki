@@ -9,17 +9,25 @@ NoiseNimbus, a SoundCloud clone, is a music and social media application that al
   * Be able to view the song page after it is uploaded
   * Being able to edit features (name, description, etc.) of the uploaded song
   * Being able to delete the track
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 5. Playing songs with progress bar with continuous play
-* When song is played, render progress bar 
-* Song will continue to play when user clicks on another NoiseNimbus link
-* Can pause, rewind, and fast-forward from progress bar
+* After a song has been selected, render a progress bar with controls
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 6. Comments
-* Song page will show comments
-* SongIndexItem will show number of comments
+* Users can comment on songs, and the song show page will show comments
+  * On other pages, the song will include the comment count
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 7. User Pages
-* Each user has a user show page
-* When logged in, a user can view another user's page
-* User page will show songs uploaded by the user
+* User pages will show the user's shared songs and recently-listened-to songs
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ------
 ### BONUS
 * Wave Forms
