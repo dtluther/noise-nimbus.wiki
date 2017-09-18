@@ -17,7 +17,7 @@ NoiseNimbus, a SoundCloud clone, is a music and social media application that al
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
-### 6. Comments
+### 6. Song Comments
 * Users can comment on songs, and the song show page will show comments
   * On other pages, the song will include the comment count
 * Adequate styling
