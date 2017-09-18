@@ -13,7 +13,7 @@
     * `SearchBarContainer` + `SearchBarIndex`
       * State: `entities`
 <br>
-**Note:** All other components are rendered inside of `MainPaige`
+Note: All other components are rendered inside of `MainPaige`
 
 ## PlayBar
 * `PlayBar`
