@@ -13,7 +13,6 @@
 ### `comments`
 * `GET api/comments/:id` - returns a comments
 * `POST api/comments` - posts a comment
-* `PATCH api/tracks/:id` - edits a comment (only available to `current_user`)
 * `DELETE api/tracks/:id` - deletes a track (only available to `current_user`)
 
 -------------
