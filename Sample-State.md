@@ -1,4 +1,4 @@
-``` 
+```
 {
   entities: {
     tracks: {
@@ -84,6 +84,10 @@
         comment_ids: [3]
       }
     }
+  }
+  nowPlaying: {
+    userId: 1,
+    trackId: 2
   }
   ui: {
     loading: true/false

@@ -11,7 +11,7 @@
     * `SessionButtonsContainer` + `SessionButtons`
       * State: `session`
     * `SearchBarContainer` + `SearchBarIndex`
-      * State: `entities`
+      * State: `entities`, `tracks`
 <br>
 Note: All other components are rendered inside of `MainPaige`
 

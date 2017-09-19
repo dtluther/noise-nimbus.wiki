@@ -35,3 +35,12 @@
 
 * `author_id` references `users`
 * `track_id` references `tracks`
+
+`plays (joins table)`
+--------
+| column name | data type | details |
+| --- | --- | --- |
+| listener_id | integer | not null, indexed |
+| track_id | integer | not null, indexed |
+| created_at | datetime | not null |
+| updated_at | datetime | not null |

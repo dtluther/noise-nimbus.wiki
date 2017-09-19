@@ -2,6 +2,7 @@
 
 ### `users`
 * `GET api/users/:id` - returns a user
+* `POST api/users/:id` - creates/logs in a user
 
 ### `tracks`
 * Do not need a `GET api/tracks` because tracks are shown on User show page (`GET api/users/:id`)
