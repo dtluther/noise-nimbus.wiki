@@ -3,11 +3,13 @@
 
 | column name | data type | details |
 | --- | --- | --- |
+| email | string | not null, indexed |
 | id | integer | not null, primary key |
 | username | string | not null, indexed |
+| first_name | string | |
 | password_digest | string | not null |
 | session_token | string | not null, indexed, unique |
-| first_name | string | |
+
 
 `tracks`
 --------
@@ -42,5 +44,6 @@
 | --- | --- | --- |
 | listener_id | integer | not null, indexed |
 | track_id | integer | not null, indexed |
+| date | date | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
