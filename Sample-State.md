@@ -86,8 +86,9 @@
     }
   }
   nowPlaying: {
-    userId: 1,
-    trackId: 2
+    currentTrack: {},
+    isPlaying: false,
+    trackQueue : []
   }
   ui: {
     loading: true/false
