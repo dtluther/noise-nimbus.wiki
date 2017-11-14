@@ -2,7 +2,7 @@ Welcome to the FSP wiki!
 
 Full Stack Project
 ==================
-### NoiseVapor
+### NoiseNimbus
 
 
 ## Proposal
